@@ -4,13 +4,14 @@ AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
+BabyRu
 Chatujme.cz
 Codolio
 Cracked Forum
 Discord.bio
+Dribbble
 GaiaOnline
 GeeksforGeeks
-HackerNews
 Hashnode
 Houzz
 Hubski
@@ -39,11 +40,8 @@ YandexMusic
 authorSTREAM
 dailykos
 fixya
-hunting
-igromania
 interpals
 mercadolivre
 opennet
-phpRU
 social.tchncs.de
 xHamster
