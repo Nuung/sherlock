@@ -18,7 +18,6 @@ LinkedIn
 Linktree
 LushStories
 Memrise
-Minecraft
 ObservableHQ
 Odysee
 PCGamer
@@ -46,4 +45,3 @@ mercadolivre
 opennet
 phpRU
 social.tchncs.de
-threads
