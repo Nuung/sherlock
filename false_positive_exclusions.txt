@@ -4,7 +4,6 @@ AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
-Blogger
 Championat
 Chatujme.cz
 Codolio
@@ -19,10 +18,8 @@ Instapaper
 LinkedIn
 Linktree
 Memrise
-Minecraft
 ObservableHQ
 Odysee
-Outgress
 PCGamer
 Rarible
 Realmeye
