@@ -1,9 +1,9 @@
+APClips
 Airliners
 AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
-Carbonmade
 Championat
 Chatujme.cz
 Codolio
@@ -15,10 +15,12 @@ GeeksforGeeks
 Hashnode
 Hubski
 Instapaper
-Itch.io
+Kongregate
 LinkedIn
 Linktree
+LushStories
 Memrise
+Minecraft
 ObservableHQ
 Odysee
 PCGamer
@@ -43,7 +45,7 @@ hunting
 igromania
 interpals
 mercadolivre
-nnRU
 opennet
 phpRU
 social.tchncs.de
+xHamster
