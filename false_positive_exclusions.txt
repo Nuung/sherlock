@@ -1,11 +1,9 @@
-APClips
 Airliners
 AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
-Audiojungle
-BabyRu
+Blogger
 Championat
 Chatujme.cz
 Codolio
@@ -17,9 +15,11 @@ GeeksforGeeks
 Hashnode
 Hubski
 Instapaper
+Itch.io
 Kongregate
 LinkedIn
 Linktree
+LushStories
 Memrise
 ObservableHQ
 Odysee
@@ -37,7 +37,6 @@ TryHackMe
 Velomania
 Vero
 Wikipedia
-Wordnik
 YandexMusic
 authorSTREAM
 dailykos
@@ -47,6 +46,4 @@ igromania
 interpals
 mercadolivre
 opennet
-phpRU
 social.tchncs.de
-xHamster
