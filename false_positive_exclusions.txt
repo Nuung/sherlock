@@ -4,10 +4,10 @@ AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
-BabyRu
 Blogger
 Championat
 Chatujme.cz
+Codecademy
 Codolio
 Cracked Forum
 DeviantArt
@@ -22,7 +22,6 @@ LinkedIn
 Linktree
 LushStories
 Memrise
-Minecraft
 ObservableHQ
 Odysee
 PCGamer
@@ -37,8 +36,6 @@ Spotify
 TryHackMe
 Velomania
 Vero
-Wikipedia
-Wordnik
 YandexMusic
 authorSTREAM
 dailykos
@@ -48,5 +45,5 @@ igromania
 interpals
 mercadolivre
 opennet
+phpRU
 social.tchncs.de
-xHamster
